@@ -1,0 +1,15 @@
+{
+  "name": "wp-redirect-map",
+  "version": "0.1.0",
+  "description": "Turn a WordPress URL inventory into redirect rules for Netlify, Cloudflare Pages and Astro, and catch chains, loops and homepage redirects before launch.",
+  "type": "module",
+  "bin": { "wp-redirect-map": "./index.mjs" },
+  "main": "./index.mjs",
+  "files": ["index.mjs", "example.csv"],
+  "engines": { "node": ">=18" },
+  "keywords": ["astro", "wordpress", "migration", "redirects", "seo", "netlify", "cloudflare-pages"],
+  "homepage": "https://wpagency.xyz/services/wordpress-to-astro/",
+  "repository": { "type": "git", "url": "git+https://github.com/wpagency/wp-redirect-map.git" },
+  "author": "WPAgency (https://wpagency.xyz)",
+  "license": "MIT"
+}
