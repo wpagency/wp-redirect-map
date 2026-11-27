@@ -1,0 +1,8 @@
+old,new,status
+/2019/05/spring-mulch-guide/,/guides/mulch/,301
+https://example.com/product-category/rock/,/products/?category=rock,301
+/?p=123,/guides/mulch/,301
+/old-promo/,,410
+/feed/,/feed.xml,200
+/guides/mulch-old/,/2019/05/spring-mulch-guide/,301
+/about-us/,/,301
